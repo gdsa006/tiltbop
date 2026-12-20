@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#143642">
+  <title>Privacy Policy | TiltBop</title>
+  <meta name="description" content="How TiltBop uses motion sensors, saves progress on Android, and handles data through Google AdMob.">
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; color: #143642; background: #fffdf7; font: 1.05rem/1.65 system-ui, sans-serif }
+    header { background: #143642; color: #fff9e6 }
+    .wrap { max-width: 54rem; margin: auto; padding-inline: clamp(1.2rem,5vw,3rem) }
+    nav, footer .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-block: 1rem }
+    .brand { font-size: 1.5rem; font-weight: 950; letter-spacing: -.06em }
+    .brand span { color: #ffbb54 }
+    a { color: #00685d; text-underline-offset: .2em; overflow-wrap: anywhere }
+    nav a { color: #99efc8; font-weight: 650; font-size: .92rem }
+    a:focus-visible { outline: 3px solid #ef8b21; outline-offset: 4px }
+    .hero { background: linear-gradient(#9cdee2,#fff1c8); overflow: hidden }
+    .sky { display: flex; align-items: center; justify-content: space-between; gap: .5rem; padding-block: 1rem 0 }
+    .sky div { padding-block: 1.8rem 2.6rem }
+    .sky svg { width: 30%; flex-shrink: 0; align-self: end }
+    h1,h2 { line-height: 1.14; text-wrap: balance }
+    h1 { font-size: clamp(2.3rem,6vw,3.7rem); letter-spacing: -.055em; margin: 0 0 .85rem; font-weight: 900 }
+    small { font-size: .9rem; font-weight: 550 }
+    main { padding-block: 2rem 3.5rem }
+    .intro { font-size: 1.22rem; font-weight: 550; line-height: 1.55; margin: 0 0 2rem }
+    section { padding: 1.65rem 0; border-top: 1px solid #c9dcd5 }
+    h2 { margin: 0; font-size: 1.45rem; letter-spacing: -.025em }
+    p, ul { margin: .8rem 0 0 }
+    ul { padding-left: 1.3rem }
+    li { padding-left: .2rem; margin-block: .4rem }
+    li::marker { color: #087b6a }
+    #contact { background: #def5ea; padding: 1.4rem; border: 0; border-radius: 1rem; margin-top: .6rem }
+    footer { background: #143642; color: white; font-size: .9rem }
+    footer a { color: #99efc8 }
+    @media(max-width: 32rem) { .sky svg { width: 31% } .sky div { padding-block: 1rem 1.5rem } small { font-size: .8rem } }
+    @media print { nav,footer,.sky svg { display:none } section { break-inside:avoid } body { font-size: 11pt } h1:before { content: "TiltBop " } }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <nav class="wrap" aria-label="Page navigation">
+      <div class="brand">Tilt<span>Bop</span></div>
+      <a href="#contact">Contact the developer</a>
+    </nav>
+  </header>
+  <div class="hero">
+    <div class="wrap sky">
+      <div>
+        <h1>Privacy Policy</h1>
+        <small>Updated <time datetime="2026-12-20">20 December 2026</time></small>
+      </div>
+      <svg viewBox="0 0 220 192" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <g id="parcel">
+            <rect width="64" height="49" rx="4" fill="#ffbb54" stroke="#643e2c" stroke-width="3"/>
+            <path d="M3 4h58v5H3zM3 42h58v5H3z" fill="#fff3cb" opacity=".45"/>
+            <path d="M26 2h12v45H26z" fill="#ffe1a1"/>
+            <path d="M46 38h12m-9-3v-9m6 9v-9" fill="none" stroke="#643e2c" stroke-width="2"/>
+            <path d="M46 28l3-5 3 5zm6 0 3-5 3 5z" fill="#643e2c"/>
+            <path d="M6 30h15v11H6z" fill="#fff9e6"/>
+            <path d="M9 32v7m3-7v7m2-7v7m4-7v7" stroke="#143642" stroke-width="1.4"/>
+          </g>
+        </defs>
+        <circle cx="155" cy="74" r="45" fill="#fff5cb"/>
+        <path d="M0 192l52-72 43 45 48-34 27 18 20-14 30 57" fill="#81b9ab"/>
+        <path d="M0 192l51-28 52 18 71-27 46 37" fill="#367571"/>
+        <path d="M87 177h46v15H87z" fill="#143642"/>
+        <rect x="57" y="169" width="106" height="12" rx="5" fill="#143642"/>
+        <rect x="57" y="168" width="106" height="5" rx="2" fill="#ffbb54"/>
+        <use href="#parcel" x="78" y="117"/>
+        <use href="#parcel" x="68" y="65"/>
+        <use href="#parcel" transform="translate(92 3) rotate(10)"/>
+        <path d="M34 60l3 9 9 3-9 3-3 9-3-9-9-3 9-3zM180 100l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#fffdf7"/>
+      </svg>
+    </div>
+  </div>
+  <main class="wrap">
+    <p class="intro">You can play TiltBop on Android without an account. Your tilt readings and game progress stay on your device. Google AdMob receives data when the game requests ads.</p>
+    <section>
+      <h2>How motion controls work</h2>
+      <p>TiltBop reads your device’s accelerometer, gyroscope and gravity sensor when available. The game uses these readings in memory to calibrate your starting position and move the stack as you tilt. It stops listening when the app pauses. The game does not save a motion history or send these readings to an advertising service.</p>
+    </section>
+    <section>
+      <h2>What your device remembers</h2>
+      <p>TiltBop saves your best score, number of rounds, selected world, unlock progress, and music, sound and vibration settings. It also saves when the last full-screen ad appeared to help space out ads between games.</p>
+      <p>These records remain on your device until you clear the app’s storage or uninstall it. TiltBop has no account or cloud save to restore your progress.</p>
+    </section>
+    <section>
+      <h2>Advertising and data sharing</h2>
+      <p>TiltBop uses Google AdMob for ads between rounds and optional rewarded ads that unlock worlds. The game starts the Google Mobile Ads SDK and requests ads when you open the app, even if you never choose a rewarded ad.</p>
+      <p>Google’s SDK automatically collects and shares the following data for advertising, analytics and fraud prevention.</p>
+      <ul>
+        <li><strong>Approximate location.</strong> Google may estimate your general area from your IP address. TiltBop does not request GPS access.</li>
+        <li><strong>App interactions.</strong> Examples include app launches, taps and video views.</li>
+        <li><strong>Diagnostics.</strong> These can include crash logs, startup time, freezes and energy usage.</li>
+        <li><strong>Identifiers.</strong> These may include the Android advertising ID, app set ID and, where applicable, identifiers associated with accounts signed in on the device.</li>
+      </ul>
+      <p>Google encrypts data collected by its Mobile Ads SDK in transit using TLS. Read <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps</a> and <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">what the SDK collects</a>.</p>
+    </section>
+    <section>
+      <h2>Your choices and deletion</h2>
+      <p>To erase your local progress and settings, open <strong>Android Settings → Apps → TiltBop → Storage → Clear storage</strong>, or uninstall TiltBop. Menu names vary by device. This permanently resets your score and world unlocks.</p>
+      <p>Clearing local storage does not delete information Google has already received. Google’s retention periods depend on the kind of data and how it is used. See <a href="https://policies.google.com/technologies/retention">Google’s retention policy</a> and <a href="https://policies.google.com/privacy#infochoices">privacy and deletion controls</a>.</p>
+      <p>TiltBop has no in-game switch to disable ad data collection. You can manage ad personalization in <a href="https://myadcenter.google.com/">My Ad Center</a>. Turning off personalization still allows data collection for purposes such as fraud prevention.</p>
+    </section>
+    <section id="contact">
+      <h2>Privacy questions</h2>
+      <p>For privacy questions about TiltBop, email the developer, <strong>Gagandeep Singh Ahuja</strong>, at <a href="mailto:developer.gagan985@gmail.com">developer.gagan985@gmail.com</a>.</p>
+      <p>If our practices change, we’ll update this page and the date above.</p>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>TiltBop for Android</span><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
